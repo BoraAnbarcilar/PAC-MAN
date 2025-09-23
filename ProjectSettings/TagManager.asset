@@ -5,11 +5,14 @@ TagManager:
   serializedVersion: 2
   tags:
   - pellet
+  - Wall
+  - ghost
+  - power
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - wall
   - Water
   - UI
   - 
